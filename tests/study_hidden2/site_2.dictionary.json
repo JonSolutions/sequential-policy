@@ -1,0 +1,209 @@
+{
+  "schema_id": "schema_s2_t2_1c3ab80",
+  "fields": [
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x2",
+      "wire": "f_2_0_a",
+      "scale": 1.0,
+      "offset": 1.2,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x0",
+      "wire": "f_2_1_b",
+      "scale": 1.25,
+      "offset": 0.55,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 1
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x3",
+      "wire": "f_2_2_c",
+      "scale": 1.6,
+      "offset": -0.4,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 2
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x4",
+      "wire": "f_2_3_d",
+      "scale": 2.0,
+      "offset": -1.1,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 3
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x1",
+      "wire": "f_2_4_e",
+      "scale": 2.0,
+      "offset": 0.0,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 4
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "id",
+      "stage": -1,
+      "canonical": "id",
+      "wire": "id_2",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "cluster",
+      "stage": -1,
+      "canonical": "cluster",
+      "wire": "cluster_2",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "fold",
+      "stage": -1,
+      "canonical": "fold",
+      "wire": "fold_2",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "action",
+      "stage": 0,
+      "canonical": "a0",
+      "wire": "a0_2_a",
+      "scale": null,
+      "offset": null,
+      "value_map": {
+        "no": 0,
+        "yes": 1
+      },
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "state",
+      "stage": 1,
+      "canonical": "l1_0",
+      "wire": "l1_0_2_k",
+      "scale": 1.1,
+      "offset": -0.6,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "state",
+      "stage": 1,
+      "canonical": "l1_1",
+      "wire": "l1_1_2_l",
+      "scale": 0.9,
+      "offset": 0.0,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 1
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "state",
+      "stage": 1,
+      "canonical": "l1_2",
+      "wire": "l1_2_2_m",
+      "scale": 1.35,
+      "offset": -0.6,
+      "value_map": null,
+      "missing_sentinel": -7777.0,
+      "ordinal": 2
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "response",
+      "stage": 1,
+      "canonical": "r1",
+      "wire": "r1_2_r",
+      "scale": null,
+      "offset": null,
+      "value_map": {
+        "false": 0,
+        "true": 1
+      },
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "action",
+      "stage": 1,
+      "canonical": "a1",
+      "wire": "a1_2_b",
+      "scale": null,
+      "offset": null,
+      "value_map": {
+        "false": 0,
+        "true": 1
+      },
+      "missing_sentinel": null,
+      "ordinal": 1
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "response",
+      "stage": 2,
+      "canonical": "r2",
+      "wire": "r2_2_s",
+      "scale": null,
+      "offset": null,
+      "value_map": {
+        "M": 0,
+        "O": 1
+      },
+      "missing_sentinel": null,
+      "ordinal": 1
+    },
+    {
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "role": "outcome",
+      "stage": 2,
+      "canonical": "y",
+      "wire": "y_2",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    }
+  ]
+}

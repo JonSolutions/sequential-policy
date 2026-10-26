@@ -1,0 +1,26 @@
+{
+  "public": {
+    "observed_raw_mean": 1.4824790074101775,
+    "selected_policy_honest_mean": 2.6536527288123284,
+    "abs_difference": 1.171173721402151,
+    "observed_count": 595
+  },
+  "hidden": {
+    "observed_raw_mean": 2.908893235258999,
+    "selected_policy_honest_mean": 3.4661448390072676,
+    "abs_difference": 0.5572516037482687,
+    "observed_count": 869
+  },
+  "hidden2": {
+    "observed_raw_mean": 1.0368146699027108,
+    "selected_policy_honest_mean": 1.4433532697644076,
+    "abs_difference": 0.4065385998616968,
+    "observed_count": 442
+  },
+  "hidden3": {
+    "observed_raw_mean": 2.8328856949262438,
+    "selected_policy_honest_mean": 3.954632702609949,
+    "abs_difference": 1.1217470076837053,
+    "observed_count": 653
+  }
+}

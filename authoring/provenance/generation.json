@@ -1,0 +1,141 @@
+{
+  "data_exports": "per-site CSVs and JSON data dictionaries; generated without solution or verifier",
+  "data_kind": "disclosed_seeded_synthetic",
+  "finite_sample_comparator": "authoring/independent_analysis.py (SciPy/BFGS, independent implementation)",
+  "generator": "authoring/generate.py",
+  "ground_truth": "seeded structural longitudinal generator with monotone intermittent censoring, vector states, and fold-local treatment-effect heterogeneity; independent of solution/pipeline.py",
+  "hidden": {
+    "T": 5,
+    "candidates": 420,
+    "common_revision": 250,
+    "folds": 5,
+    "honest": true,
+    "p": 9,
+    "sites": 6,
+    "state_counts": [
+      2,
+      2,
+      1,
+      2
+    ]
+  },
+  "hidden2": {
+    "T": 2,
+    "candidates": 180,
+    "common_revision": 220,
+    "folds": 3,
+    "honest": false,
+    "p": 5,
+    "sites": 3,
+    "state_counts": [
+      3
+    ]
+  },
+  "hidden2_seed": 287331,
+  "hidden3": {
+    "T": 4,
+    "candidates": 360,
+    "common_revision": 240,
+    "folds": 6,
+    "honest": true,
+    "p": 7,
+    "sites": 5,
+    "state_counts": [
+      1,
+      3,
+      2
+    ]
+  },
+  "hidden3_seed": 391087,
+  "hidden_seed": 183271,
+  "public": {
+    "T": 3,
+    "candidates": 260,
+    "common_revision": 200,
+    "folds": 4,
+    "honest": true,
+    "p": 6,
+    "sites": 4,
+    "state_counts": [
+      2,
+      1
+    ]
+  },
+  "public_seed": 91973,
+  "release_summary": {
+    "hidden": {
+      "release": 250,
+      "source_n": 1800,
+      "source_sites": 6,
+      "target_n": 280
+    },
+    "hidden2": {
+      "release": 220,
+      "source_n": 540,
+      "source_sites": 3,
+      "target_n": 220
+    },
+    "hidden3": {
+      "release": 240,
+      "source_n": 1200,
+      "source_sites": 5,
+      "target_n": 250
+    },
+    "public": {
+      "release": 200,
+      "source_n": 880,
+      "source_sites": 4,
+      "target_n": 300
+    }
+  },
+  "released_file_sha256": {
+    "environment/study/cohort-manifest.json": "7f69fc0cfbd35ef1807932fea9d945b7fa9869a0ffdf182e6a61a61729a2d9d1",
+    "environment/study/site_0.csv": "c4e7951c87eea010f4df45fbade46a5c4997b37d49e7802805ba3454c83d557e",
+    "environment/study/site_0.dictionary.json": "b8807b417701d4fa82ae82742d8226007e06442c7992a08468a86cf88ec0fe47",
+    "environment/study/site_1.csv": "2e38ae42b8888a1d274ffdfade04bd67881537035b56f5f48be2a7e368033e09",
+    "environment/study/site_1.dictionary.json": "4b1be9594df088498b1d3358197d62d54c62e6cc45cd961361e00d39468ed1b4",
+    "environment/study/site_2.csv": "0c24c389f9a39e95767cd2a8565bbc0b08bb661ecf913eb0b491bd57591c396d",
+    "environment/study/site_2.dictionary.json": "6b627d87c3a6db7778b4133f9c14efd4c86d02feb5e63c8b4f7f742597001e1f",
+    "environment/study/site_3.csv": "0fa1c20ea279acebd59a7ae9663b2879bdbaf45f3e426fcc6e2ebf39cce3252d",
+    "environment/study/site_3.dictionary.json": "5c2d50aa7faf4d18ce8ea96ba86ff5cbc35eee286c7f2d6e8e7821bbe8fb527d",
+    "environment/study/target.csv": "1281a58671dad69a4c92ed6c7e597ed5650dd241672fd8bd1ffb661d1ef21e11",
+    "environment/study/target.dictionary.json": "cd426db0e8fdc379162e436ec2765373aff04e606506c380401b23f35dd0cec0",
+    "tests/study_hidden/cohort-manifest.json": "a0d2d8702aa830172484be8cbc74420c084ba417954119b394e34689f17d5c19",
+    "tests/study_hidden/site_0.csv": "df611755e3a0ae459485e8dd26a69f60fd898ea647baf665b7ce2f5978afbcdf",
+    "tests/study_hidden/site_0.dictionary.json": "c11af2364387025a76288b860f81f3473a83845a5db4dab37ffc79e4523c6925",
+    "tests/study_hidden/site_1.csv": "0900a6308dc786ddfefa3993ebe6e1f5f96e3357688c056545b40b88614d3695",
+    "tests/study_hidden/site_1.dictionary.json": "283062e86ee34b3e84d6bd4b02f64875f1b35110aab75a2c41a4383397dae276",
+    "tests/study_hidden/site_2.csv": "fdbcd643fc3593150dc03145075f6a9cf6e2d2b7688a27d6a18db186c3b04577",
+    "tests/study_hidden/site_2.dictionary.json": "610f1c75385be15f7e8646f9a8a2792624dff854e04760fe544a969c6cceaa17",
+    "tests/study_hidden/site_3.csv": "8728e0ceffc660c5e24686454393da0a8e0ec2792be451394974bae2f9f91a1c",
+    "tests/study_hidden/site_3.dictionary.json": "937f9ba4daeaa77be700b7cd9af3f92e3a8f0e3e517bf84fc2b99bc38b41e077",
+    "tests/study_hidden/site_4.csv": "e0f5f507a24d71547a63638d00494e97e87e9751651aa9c0546058a929e8fb24",
+    "tests/study_hidden/site_4.dictionary.json": "0b600633d649467c45e09782fc24f6fc06967d090dedcd7166ac69517d17fd38",
+    "tests/study_hidden/site_5.csv": "e6e7fc414ecadc5b7c1573bce11017d75b643b3dfc399970ab2a271873d5b90d",
+    "tests/study_hidden/site_5.dictionary.json": "5c4c433fd1af6fae5eeeb3e845371a8b282bec552f278cf4394322987ced4d62",
+    "tests/study_hidden/target.csv": "0a226d32319e50cc35890ebb4bef851f1234e76e7ae80f8e9db5f02da0d018a5",
+    "tests/study_hidden/target.dictionary.json": "0fc4fcc46d5cdfabb03c809df87fa4f2fd582e1e2546431803e55f5e1fda83b3",
+    "tests/study_hidden2/cohort-manifest.json": "aa76ae24fa82e0c9c29b2376a05d4362887c62008245b6b234f0b69d27e63270",
+    "tests/study_hidden2/site_0.csv": "2535cbf898a1d46fedfa0ac77666bf0dc7fe355a9cd12e3918fee8a7b509f5fa",
+    "tests/study_hidden2/site_0.dictionary.json": "dfe2f8aa842a65c5a2c8f3b75e5924ab56c72970c300bb0c7b7d008832bfa7fb",
+    "tests/study_hidden2/site_1.csv": "9d22bef05851939f552861a93e2f04dedefe5063b0fdf338acb0b7808270218d",
+    "tests/study_hidden2/site_1.dictionary.json": "dad2571af79f6830326fd254b6bf927c59b970b5e078038b391dad4b5bb1f790",
+    "tests/study_hidden2/site_2.csv": "86f279726c9a6a64f713b31a64c83590c8a6218b4433fd364e05b716461894db",
+    "tests/study_hidden2/site_2.dictionary.json": "c538db66438f2dd8d7211bb6a816f6c1ce30814428e6e5413b7ec99cab9cc64f",
+    "tests/study_hidden2/target.csv": "a53ed7123c209e3cbb7682a573da8a310aeadf1c7b7bddc50ddd7e48903f7ba0",
+    "tests/study_hidden2/target.dictionary.json": "57b7dec16a7a0282d1537701376a37ac2b5089d4747f39e81bd22f5d19df14d0",
+    "tests/study_hidden3/cohort-manifest.json": "0497aa58d8006884d8ee38ab860b53e16dd1c27cdb92afd2877b4c12a166d0d5",
+    "tests/study_hidden3/site_0.csv": "ce29bdb99225b6960d23e718d817a9ea3273c2144847f396f643b104220fff81",
+    "tests/study_hidden3/site_0.dictionary.json": "6321d8cffbe4ac75de0f1b44e48e5660b0cd76824a53518c51051391a547cbdc",
+    "tests/study_hidden3/site_1.csv": "9290f763e0ab339307943c5d500af1d2c1b327ada7e30e1524833ec4f5dc552a",
+    "tests/study_hidden3/site_1.dictionary.json": "486aa98a5bca53df3ca022a827f89c640077c8d3633f7bd6a5cc4e97aabfab81",
+    "tests/study_hidden3/site_2.csv": "1437a31f096173bf0494996e8de928e3613c92fddc03afaa9c918cb52ea0abfd",
+    "tests/study_hidden3/site_2.dictionary.json": "fde5453fbc6ce94ec19505657e1d4b239f72e811968808217956bb195e8548c6",
+    "tests/study_hidden3/site_3.csv": "c853a6fac9e859bfb4dbc241824548a7910b46d0b9296b14acb9dca69ead7bed",
+    "tests/study_hidden3/site_3.dictionary.json": "e3e435864c37cad20928b91d803579e4d06cbe09b518d3f1b19504afa5b94d28",
+    "tests/study_hidden3/site_4.csv": "5f477e92ffa81f95b8ca5ff2c5552ddd5056e1bc19049b9caae63dab947856e5",
+    "tests/study_hidden3/site_4.dictionary.json": "178c67be3d10d6caefc529dc7a55c2ce0e8b542bdcdcb4b610d98738d74c6edf",
+    "tests/study_hidden3/target.csv": "92f3b04868fae95e53d7009064c139022b6f636b28fad53d846a824dbbee4cb7",
+    "tests/study_hidden3/target.dictionary.json": "505a0de0b8300fbebacd60b07692612561fe858cafa913497632a026232082a9"
+  }
+}

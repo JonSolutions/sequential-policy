@@ -1,0 +1,94 @@
+{
+  "candidate_loss_pairs": [
+    {
+      "abs_diff": 7.859735084991826e-11,
+      "basis": "raw",
+      "independent_loss": 0.6630841894830195,
+      "lambda": 0.012,
+      "reference_loss": 0.6630841895616169
+    },
+    {
+      "abs_diff": 1.07276754146568e-09,
+      "basis": "raw",
+      "independent_loss": 0.6383306102863816,
+      "lambda": 0.05,
+      "reference_loss": 0.6383306113591491
+    },
+    {
+      "abs_diff": 7.378947453062779e-10,
+      "basis": "raw",
+      "independent_loss": 0.6383306708567902,
+      "lambda": 0.2,
+      "reference_loss": 0.6383306715946849
+    },
+    {
+      "abs_diff": 9.228950936801539e-12,
+      "basis": "raw",
+      "independent_loss": 0.6583867109935444,
+      "lambda": 0.8,
+      "reference_loss": 0.6583867109843154
+    },
+    {
+      "abs_diff": 4.904683326145687e-10,
+      "basis": "raw",
+      "independent_loss": 0.6765269672611096,
+      "lambda": 3.2,
+      "reference_loss": 0.676526967751578
+    },
+    {
+      "abs_diff": 7.295173243271336e-09,
+      "basis": "hinge",
+      "independent_loss": 0.7446207337832189,
+      "lambda": 0.012,
+      "reference_loss": 0.7446207410783922
+    },
+    {
+      "abs_diff": 3.9513059491014246e-10,
+      "basis": "hinge",
+      "independent_loss": 0.6762932236515925,
+      "lambda": 0.05,
+      "reference_loss": 0.6762932232564619
+    },
+    {
+      "abs_diff": 9.628148278650883e-10,
+      "basis": "hinge",
+      "independent_loss": 0.6549028335741705,
+      "lambda": 0.2,
+      "reference_loss": 0.6549028326113556
+    },
+    {
+      "abs_diff": 7.589739947633234e-11,
+      "basis": "hinge",
+      "independent_loss": 0.6646360666742739,
+      "lambda": 0.8,
+      "reference_loss": 0.6646360667501713
+    },
+    {
+      "abs_diff": 1.348871014883457e-10,
+      "basis": "hinge",
+      "independent_loss": 0.6772703540455942,
+      "lambda": 3.2,
+      "reference_loss": 0.6772703539107071
+    }
+  ],
+  "case": "hidden3",
+  "excluded_fold": [
+    0
+  ],
+  "independent_top2_gap": 6.057040857765372e-08,
+  "independent_winner": {
+    "basis": "raw",
+    "lambda": 0.05
+  },
+  "margin_over_numeric_disagreement": 8.256902718116015,
+  "margin_over_top2_gap_disagreement": 179.8758706957543,
+  "maximum_per_candidate_optimizer_loss_disagreement": 7.295173243271336e-09,
+  "nuisance": "e3",
+  "reference_winner": {
+    "basis": "raw",
+    "lambda": 0.05
+  },
+  "selection_margin": 6.023553578149432e-08,
+  "site": "site_0",
+  "top2_gap_disagreement": 3.3487279615940224e-10
+}

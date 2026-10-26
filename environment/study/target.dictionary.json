@@ -1,0 +1,101 @@
+{
+  "schema_id": "schema_target_t3_7a7c714",
+  "fields": [
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x2",
+      "wire": "f_99_0_a",
+      "scale": 1.0,
+      "offset": -1.1,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x5",
+      "wire": "f_99_1_b",
+      "scale": 2.0,
+      "offset": -1.1,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 1
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x4",
+      "wire": "f_99_2_c",
+      "scale": 0.5,
+      "offset": 1.2,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 2
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x0",
+      "wire": "f_99_3_d",
+      "scale": 1.0,
+      "offset": 1.2,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 3
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x1",
+      "wire": "f_99_4_e",
+      "scale": 1.0,
+      "offset": -1.1,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 4
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "feature",
+      "stage": -1,
+      "canonical": "x3",
+      "wire": "f_99_5_f",
+      "scale": 2.0,
+      "offset": -1.1,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 5
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "id",
+      "stage": -1,
+      "canonical": "id",
+      "wire": "id_99",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    },
+    {
+      "schema_id": "schema_target_t3_7a7c714",
+      "role": "group",
+      "stage": -1,
+      "canonical": "group",
+      "wire": "group_99",
+      "scale": null,
+      "offset": null,
+      "value_map": null,
+      "missing_sentinel": null,
+      "ordinal": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = ["/app/output/pipeline.py", "/app/output/model.json", "/app/output/value.json", "/app/output/bootstrap.json", "/app/output/sensitivity.json", "/app/output/policy.json", "/app/output/audit.json"]
+
+[task]
+name = "afterquery/sequential-policy-audit"
+version = "4.1.0"
+description = "Replicate a multicentre adaptive-intervention analysis with fold-honest policy selection and target-population transport."
+keywords = ["statistics", "causal-inference", "longitudinal-data", "dynamic-treatment-regimes", "cross-fitting", "missing-data", "transport", "policy-learning"]
+
+[[task.authors]]
+name = "James Balamuta"
+email = "jamesbalutatre@gmail.com"
+
+[metadata]
+author_name = "James Balamuta"
+author_email = "jamesbalutatre@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "https://www.researchgate.net/profile/James-Balamuta"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "statistics"
+subfield = "Longitudinal causal inference, missing data, and dynamic treatment policy learning"
+category = "Science"
+subcategory = "Statistics & Machine Learning"
+tags = ["longitudinal-causal-inference", "dynamic-treatment-regimes", "honest-policy-selection", "cross-fitting", "multicentre-cohorts", "entropy-balancing", "clustered-inference"]
+expert_time_estimate_hours = 18
+relevant_experience = "Advanced longitudinal causal inference, doubly robust estimation, competing adaptive-regime selection, monotone missingness, nested cross-fitting, transportability, and clustered uncertainty in multicentre outcomes research."
+difficulty_explanation = "A real biostatistician reproducing a registered adaptive intervention analysis must distinguish the value of one learned deployment rule from the unbiased held-out value of the procedure that chooses it. The benchmark study extracts are synthetic, seeded, and frozen before any answer is computed. Sources are independent multi-centre cohorts with site-specific dictionaries; the target cohort defines the transported estimand. The scientific challenge is a nested sample-split dependency graph: selecting nuisance bases, estimating quantile spline knots, standardizing regressors and constructing doubly robust continuation targets may not import observations from the fold on which the learned rule is later evaluated. Candidate-specific constraints depend on target-population state regressions trained separately for deployment and honest fold-local selection. Hidden studies vary stage count, state dimensionality, monotone follow-up loss, nuisance selections, constraint geometry, and fold count. A transcription that reuses pooled preprocessing or scores its deployment rule in place of honest selection will fail."
+solution_explanation = "The reference harmonizes frozen site CSVs through their independent codebooks; nests adaptive spline and ridge selection within each required training world; computes treatment, follow-up and outcome nuisance models; constructs sequential augmented policy scores without cross-world pseudo-outcome leakage; fits target-transport weights and longitudinal state models; and independently selects deployment and fold-local regimes. It reports the transported estimate, cluster uncertainty, preregistered wild bootstrap, sensitivity and target feasibility with documented finite-sample conventions."
+verification_explanation = "The public and sealed raw data are generated from fixed disclosed simulation seeds, separately from solution code. A structurally distinct SciPy/BFGS comparator in authoring/independent_analysis.py reads the frozen CSVs and data dictionaries, recomputes the registered analysis independently, and generates the sealed numerical references. Its source structure, regression optimizer, transport solver, fold-world recursion and report builder are different from solution/pipeline.py; no solution import is used. Fresh cross-implementation comparisons, margins and actual shortcut probes accompany the task. The isolated verifier compares model choices and learned knots, policy choices, release and schema identifiers, full numeric outputs and ordering on public, five-stage, two-stage and four-stage releases. Agent code runs as an unprivileged process with no access to sealed data or checker code."
+
+[agent]
+timeout_sec = 10800.0
+
+[verifier]
+timeout_sec = 7200.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 2400.0
+cpus = 8
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

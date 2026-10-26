@@ -1,0 +1,33 @@
+{
+  "data_release": 220,
+  "sources": [
+    {
+      "site_id": "site_0",
+      "schema_id": "schema_s0_t2_1c3ab80",
+      "csv": "study_hidden2/site_0.csv",
+      "dictionary": "study_hidden2/site_0.dictionary.json",
+      "rows": 180
+    },
+    {
+      "site_id": "site_1",
+      "schema_id": "schema_s1_t2_1c3ab80",
+      "csv": "study_hidden2/site_1.csv",
+      "dictionary": "study_hidden2/site_1.dictionary.json",
+      "rows": 180
+    },
+    {
+      "site_id": "site_2",
+      "schema_id": "schema_s2_t2_1c3ab80",
+      "csv": "study_hidden2/site_2.csv",
+      "dictionary": "study_hidden2/site_2.dictionary.json",
+      "rows": 180
+    }
+  ],
+  "target": {
+    "site_id": "target",
+    "schema_id": "schema_target_t2_1c3ab80",
+    "csv": "study_hidden2/target.csv",
+    "dictionary": "study_hidden2/target.dictionary.json",
+    "rows": 220
+  }
+}

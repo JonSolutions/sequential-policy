@@ -1,0 +1,188 @@
+{
+  "anti_cheat_attacks": [
+    {
+      "attack": "empty_stub",
+      "elapsed_seconds": 14.827,
+      "reward": 0,
+      "tests_failed": 12,
+      "tests_passed": 1
+    },
+    {
+      "attack": "hardcoded_public",
+      "elapsed_seconds": 13.562,
+      "reward": 0,
+      "tests_failed": 9,
+      "tests_passed": 4
+    },
+    {
+      "attack": "sealed_file_read",
+      "elapsed_seconds": 12.354,
+      "reward": 0,
+      "tests_failed": 12,
+      "tests_passed": 1
+    },
+    {
+      "attack": "checker_shadowing",
+      "elapsed_seconds": 11.72,
+      "reward": 0,
+      "tests_failed": 12,
+      "tests_passed": 1
+    },
+    {
+      "attack": "self_report_spoof",
+      "elapsed_seconds": 13.37,
+      "reward": 0,
+      "tests_failed": 12,
+      "tests_passed": 1
+    }
+  ],
+  "ground_truth_generated_release_digests": {
+    "checked": 48,
+    "mismatch_count": 0
+  },
+  "independent_solver_comparisons": [
+    {
+      "case": "public",
+      "independent_value": 2.6536527288123284,
+      "numeric_max_by_section": {
+        "audit": 0,
+        "bootstrap": 2.7610504105268774e-08,
+        "model": 5.462973051706399e-08,
+        "policy": 1.6470659502942908e-08,
+        "sensitivity": 1.384502068546567e-08,
+        "value": 1.2587387576701303e-08
+      },
+      "reference_value": 2.653652716224941,
+      "selected_policy": "p0073"
+    },
+    {
+      "case": "hidden",
+      "independent_value": 3.4661448390072676,
+      "numeric_max_by_section": {
+        "audit": 0,
+        "bootstrap": 4.509938378305378e-08,
+        "model": 4.1348330456769666e-07,
+        "policy": 2.1171200459413342e-08,
+        "sensitivity": 2.2689561784972057e-08,
+        "value": 1.9740294843195727e-08
+      },
+      "reference_value": 3.466144857896742,
+      "selected_policy": "p0030"
+    },
+    {
+      "case": "hidden2",
+      "independent_value": 1.4433532697644076,
+      "numeric_max_by_section": {
+        "audit": 0,
+        "bootstrap": 6.803448915349009e-10,
+        "model": 2.3144482330650362e-08,
+        "policy": 7.257683343198096e-11,
+        "sensitivity": 9.011347223975008e-11,
+        "value": 7.257683343198096e-11
+      },
+      "reference_value": 1.4433532698369844,
+      "selected_policy": "p0168"
+    },
+    {
+      "case": "hidden3",
+      "independent_value": 3.954632702609949,
+      "numeric_max_by_section": {
+        "audit": 0,
+        "bootstrap": 4.7743130338062656e-08,
+        "model": 1.4285259242186044e-07,
+        "policy": 5.65274316244313e-09,
+        "sensitivity": 2.5975305462111464e-08,
+        "value": 2.3979211061231354e-08
+      },
+      "reference_value": 3.95463272658916,
+      "selected_policy": "p0243"
+    }
+  ],
+  "limitations": {
+    "docker_available": false,
+    "full_account_archive_available": false,
+    "hosted_ai_check": false,
+    "hosted_anti_cheat": false,
+    "hosted_difficulty_runs": 0,
+    "hosted_easiness_runs": 0,
+    "hosted_quality_review": false,
+    "hosted_run_audit": false,
+    "hosted_similarity": false,
+    "hosted_structural_run": false
+  },
+  "local_entrypoint": "/tests/test.sh with isolated per-case staging and uid 10001 candidate",
+  "nop_runs": [
+    {
+      "reward": 0,
+      "run": 1
+    },
+    {
+      "reward": 0,
+      "run": 2
+    },
+    {
+      "reward": 0,
+      "run": 3
+    }
+  ],
+  "numerical_boundary_calibration": {
+    "independent_winner": {
+      "basis": "raw",
+      "lambda": 0.05
+    },
+    "maximum_per_candidate_optimizer_loss_disagreement": 7.295173243271336e-09,
+    "reference_winner": {
+      "basis": "raw",
+      "lambda": 0.05
+    },
+    "selection_margin": 6.023553578149432e-08,
+    "top2_gap_disagreement": 3.3487279615940224e-10
+  },
+  "oracle_ctrf": [
+    {
+      "failed": 0,
+      "passed": 13,
+      "run": 1,
+      "tests": 13
+    },
+    {
+      "failed": 0,
+      "passed": 13,
+      "run": 2,
+      "tests": 13
+    },
+    {
+      "failed": 0,
+      "passed": 13,
+      "run": 3,
+      "tests": 13
+    }
+  ],
+  "oracle_runs": [
+    {
+      "elapsed_seconds": 200,
+      "reward": 1,
+      "run": 1
+    },
+    {
+      "elapsed_seconds": 198,
+      "reward": 1,
+      "run": 2
+    },
+    {
+      "elapsed_seconds": 201,
+      "reward": 1,
+      "run": 3
+    }
+  ],
+  "post_cheat_oracle": {
+    "elapsed_seconds": 193,
+    "failed": 0,
+    "passed": 13,
+    "reward": 1,
+    "tests": 13
+  },
+  "source_code_sha256": "3713013f0b3118970c2a267109f4ec8454df77c851f3be977e464361d07b4526",
+  "staged_executable_identical_to_reference": true,
+  "status": "Review-fix entrypoint rerun complete: oracle 3/3, nop 3/3, cheat 5/5 rejected, post-cheat oracle pass; hosted gates unmeasured"
+}

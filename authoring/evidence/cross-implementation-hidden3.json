@@ -1,0 +1,57 @@
+{
+  "case": "hidden3",
+  "numeric_max_by_section": {
+    "model": [
+      1.4285259242186044e-07,
+      "root.model.sites[0].fold_models[5].c4.coef[0]",
+      2.2358863763805834,
+      2.235886519233176
+    ],
+    "value": [
+      2.3979211061231354e-08,
+      "root.value.estimate",
+      3.95463272658916,
+      3.954632702609949
+    ],
+    "bootstrap": [
+      4.7743130338062656e-08,
+      "root.bootstrap.quantiles.0.975",
+      5.333370448452678,
+      5.333370400709548
+    ],
+    "sensitivity": [
+      2.5975305462111464e-08,
+      "root.sensitivity.upper",
+      4.001369332398164,
+      4.001369306422858
+    ],
+    "policy": [
+      5.65274316244313e-09,
+      "root.policy.value",
+      4.600586031953728,
+      4.600586037606472
+    ],
+    "audit": [
+      0,
+      "root.audit.data_release",
+      240,
+      240
+    ]
+  },
+  "discrete_mismatches": [],
+  "oracle_value": {
+    "estimate": 3.95463272658916,
+    "se": 0.7231348127334156,
+    "lcb": 3.02789817523085,
+    "clusters": 300
+  },
+  "independent_value": {
+    "clusters": 300,
+    "estimate": 3.954632702609949,
+    "lcb": 3.027898170680114,
+    "se": 0.7231347975732959
+  },
+  "oracle_policy": "p0243",
+  "independent_policy": "p0243",
+  "execution_seconds": 91.25301265716553
+}

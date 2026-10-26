@@ -1,0 +1,16 @@
+{
+  "all_finite": true,
+  "case": "hidden3",
+  "cells_below_1e-6": 1,
+  "cells_below_1e-8": 0,
+  "seconds": 54.276,
+  "smallest_validation_loss_margin": {
+    "excluded_folds": [
+      0
+    ],
+    "gap": 6.023553578149432e-08,
+    "nuisance": "e3",
+    "site": "site_0"
+  },
+  "world_nuisance_cells": 945
+}
